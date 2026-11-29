@@ -86,7 +86,8 @@ exemplo de CFM em vez de copiá-lo.
 - **Semana 1.** Reunião, brief, regra do conselho, site no ar em preview. Ele vê
   a casa, os serviços e os contatos. Ainda não é campanha de busca.
 - **Semana 2.** Ele devolve o que está errado. Você corrige, aponta o domínio,
-  verifica o Search Console e alinha o Perfil da Empresa.
+  verifica o Search Console, abre o projeto no OpenSEO
+  (`reference/seo/10-openseo.md`) e alinha o Perfil da Empresa.
 - **Lançamento.** Só o que ele aprovou fica indexável. O resto continua no ar,
   fora do Google. Com o domínio no ar, rode `npx is-agentic <domínio> --json`
   e guarde o link do relatório. Corrija o que ele marcar como essencial antes
