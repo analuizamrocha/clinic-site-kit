@@ -21,7 +21,8 @@ Nunca invente números. Não prometa o resultado de um caso para outro cliente. 
 7. [Medição](07-medicao.md) — Search Console, GA4, consulta marcada, changelog, core update
 8. [Visibilidade em IA](08-visibilidade-ia.md) — busca por IA e o teste de 8 perguntas
 9. [Saúde e CFM](09-saude-cfm.md) — piso editorial em medicina; o exemplo trabalhado está ao lado
-10. [Fontes](fontes.md) — origem de cada afirmação deste playbook
+10. [OpenSEO](10-openseo.md) — contexto do cliente, pesquisa com créditos e loop, quando houver projeto
+11. [Fontes](fontes.md) — origem de cada afirmação deste playbook
 
 Prompts prontos, nesta pasta: [mapa-do-assunto](prompts/mapa-do-assunto.md), [nova-pagina](prompts/nova-pagina.md), [auditoria-ia-gptzero](prompts/auditoria-ia-gptzero.md), [checagem-tecnica](prompts/checagem-tecnica.md).
 
@@ -35,13 +36,13 @@ Prompts prontos, nesta pasta: [mapa-do-assunto](prompts/mapa-do-assunto.md), [no
 6. Em cada página, deixe o esforço visível (foto própria, número próprio, prova, opinião assinada) e responda a pergunta no primeiro parágrafo. Ver [Checklist](03-checklist-pagina.md).
 7. Ligue as páginas com links no corpo do texto, não só no menu. Posts apontam para a página dona do serviço.
 8. Feche o [Google Meu Negócio e o NAP](06-autoridade-local.md) no mesmo dia do ar.
-9. Ligue Search Console e GA4 no lançamento. Abra o changelog em `docs/seo-strategy.md`. Faça a previsão antes de cada mudança relevante. Ver [Medição](07-medicao.md).
+9. Ligue Search Console e GA4 no lançamento. Se o cliente tiver projeto no [OpenSEO](10-openseo.md), abra-o no mesmo dia. Abra o changelog em `docs/seo-strategy.md`. Faça a previsão antes de cada mudança relevante. Ver [Medição](07-medicao.md).
 10. Rode o [teste de visibilidade em IA](08-visibilidade-ia.md) para ter a linha de base (X/32).
 11. Só então o blog: menos páginas, mais fundas, assistidas por IA e revisadas linha a linha pelo profissional. Texto clínico nasce com `indexable: false` até a aprovação.
 
 ## Ordem para um site que já existe
 
-1. Inventário das páginas indexáveis e leitura do Search Console (3 meses, se houver acesso). Sem acesso, declare a lacuna. Não invente cliques nem posição.
+1. Inventário das páginas indexáveis e leitura do Search Console (3 meses, se houver acesso). Com [OpenSEO](10-openseo.md), comece pelo contexto do projeto. Sem acesso, declare a lacuna. Não invente cliques nem posição.
 2. Auditoria de qualidade e de IA (`prompts/auditoria-ia-gptzero.md`), com os critérios de esforço.
 3. Mapa do assunto comparado com o que já está no ar: o que falta, o que juntar, o que redirecionar (301), onde pôr link interno (`prompts/mapa-do-assunto.md`).
 4. Checagem técnica (`prompts/checagem-tecnica.md`): HTML sem JavaScript, schema = texto visível, sitemap, profundidade de clique.

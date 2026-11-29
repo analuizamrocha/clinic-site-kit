@@ -70,6 +70,11 @@ herdam o CFM.
 
 Antes de um PR de conteúdo, preencha `docs/checklist-pagina-pr.md`.
 Prompts prontos: `docs/clinic-kit/seo/prompts/`.
+
+Se o cliente tiver projeto no OpenSEO, leia o contexto do projeto antes do
+trabalho de SEO e siga `docs/clinic-kit/seo/10-openseo.md`. Dado do OpenSEO
+(números, decisões de negócio, identificadores) não entra em arquivo, commit
+nem PR.
 Conferência de HTML sem JavaScript, fora do `bun run check`:
 
 ```bash

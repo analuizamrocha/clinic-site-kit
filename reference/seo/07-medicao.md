@@ -6,7 +6,7 @@ Meça consulta marcada (e, quando der, consulta que aconteceu), não só posiç�
 
 - **Search Console.** Fonte principal de impressões, cliques, CTR e posição. Também indexação, vitais e 404.
 - **GA4.** Escolha um número de negócio para olhar com disciplina (ex.: clique para WhatsApp ou pedido de agendamento, depois do consentimento). Não espalhe dezenas de eventos com título de página ou mensagem pré-preenchida — o starter já restringe isso por LGPD.
-- **Uma ferramenta de posição**, se houver. Só uma. A "dificuldade" da palavra muda de fornecedor para fornecedor.
+- **Uma ferramenta de posição**, se houver. Só uma. O time usa o [OpenSEO](10-openseo.md). A "dificuldade" da palavra muda de fornecedor para fornecedor.
 - **Changelog do site.** Sem isso, ninguém sabe o que mudou antes de um core update.
 
 Não misture Google Ads com orgânico na hora de contar vitória. Se o cliente veicula ads, registre os dois canais. O caso da Ana (cerca de 19 mil cliques e 2,61 milhões de impressões em 3 meses) teve ads. Esse recorte não se conta como "só SEO".
